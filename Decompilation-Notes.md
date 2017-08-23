@@ -1,0 +1,1 @@
+Note that a demangler such as the one at https://demangler.com/ will show variables with the suffix type `3PAPADA` (such as with a variable `?gCombatFxNames@@3PAPADA`) as a char** (pointer to a char pointer), when in actuality this is a char*[], an array of char pointers.  Using the wrong type (char**) will compile and run, but cause a segfault at runtime.
